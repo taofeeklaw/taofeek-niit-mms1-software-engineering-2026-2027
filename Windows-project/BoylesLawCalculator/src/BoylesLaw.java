@@ -49,6 +49,7 @@ public class BoylesLaw extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setTitle("BOYLE'S LAW CALCULATOR");
+        setIconImage(new javax.swing.ImageIcon(getClass().getResource("images/icon.png")).getImage());
         setResizable(false);
 
         jPanel1.setBackground(new java.awt.Color(163, 184, 204));

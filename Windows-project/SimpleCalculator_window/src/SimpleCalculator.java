@@ -49,7 +49,8 @@ public class SimpleCalculator extends javax.swing.JFrame {
         clearBtn = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setTitle("Simple Calculator");
+        setTitle("SIMPLE CALCULATOR");
+        setIconImage(new javax.swing.ImageIcon(getClass().getResource("images/icon.png")).getImage());
         setResizable(false);
 
         simplCalculatorPanel.setBackground(new java.awt.Color(246, 246, 246));
